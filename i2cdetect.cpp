@@ -17,8 +17,7 @@ i2cdetect::~i2cdetect() {
 
 void i2cdetect::i2cScan(uint8_t first, uint8_t last) {
   uint8_t address, error, i2ccount;
-  char buff[10];
- 
+
   i2ccount=0;
   for (address = 0; address <= 119; address++) {
     if (address >= first && address <= last) {
